@@ -43,8 +43,9 @@ func main() {
 
 ### 🛠️ My Work
 
-- 📖 **[md-reader](https://github.com/mr-vill4in/md-reader)** — a fast, fully local Markdown viewer extension for Chrome/Edge/Firefox. 90% smaller bundle than upstream, print & HTML export, zero tracking.
-- 🔎 Offensive security tooling & pentest automation — Go, Python, Bash.
+- 📖 **[md-reader](https://github.com/mr-vill4in/md-reader)** — a fast, fully local Markdown viewer extension for Chrome/Edge/Firefox; 90% smaller bundle than upstream, print & HTML export, zero tracking.
+- 🎯 **Bug bounty & recon tooling** — [dorkrecon](https://github.com/mr-vill4in/dorkrecon) (automated Google-dork recon), [xsser](https://github.com/mr-vill4in/xsser) (XSS reflection checker), [aliver](https://github.com/mr-vill4in/aliver), [Hunter_BoT](https://github.com/mr-vill4in/Hunter_BoT).
+- 💥 **CVE research & PoCs** — [Spring4Shell](https://github.com/mr-vill4in/Spring4shell), [Log4Shell fuzzer](https://github.com/mr-vill4in/log4j-fuzzer), [CVE-2022-1388](https://github.com/mr-vill4in/CVE-2022-1388), [subdomain takeovers](https://github.com/mr-vill4in/subdomain-takeover).
 - 🛡️ Smart contract security audits & web3 attack-surface research.
 
 ### 📊 GitHub Stats
